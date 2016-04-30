@@ -1,0 +1,3 @@
+We can potentially use Google image search to return results...
+
+https://developers.google.com/custom-search/json-api/v1/overview
