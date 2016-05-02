@@ -1,6 +1,6 @@
 ### Normal User Flow  
 - Login, Job Setup/ Management/ Review, Tagging View, LogOut  
-- Additional Pages: User Management/ Profile, Help
+- Additional Pages: User Management/ Profile, Help  
   
   
   
