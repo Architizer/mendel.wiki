@@ -1,12 +1,12 @@
-## Login ##  
+## Login   
   
 In order to tag keywords, users must **log in**.  
   
-## User Management/ Profiles ##  
+## User Management/ Profiles   
   
 Users can modify their individual profiles and view their permissions level.  
   
-## Job Setup/ Management/ Review ##   
+## Job Setup/ Management/ Review    
   
 From this view, Admin Users can **Create** a job, **Assign** a job to another user, **Start** work on a job, **Resume** a paused job, **Review and Edit** their completed work on a job, and **Accept** finalized jobs that have been sent by Normal Users.  
   
