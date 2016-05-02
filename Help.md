@@ -1,1 +1,0 @@
-Open the tagger page
