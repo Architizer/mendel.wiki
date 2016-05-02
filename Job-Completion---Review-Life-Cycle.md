@@ -1,18 +1,18 @@
-## Login##  
+## Login ##  
   
 In order to tag keywords, users must **log in**.  
   
-## User Management/ Profiles##  
+## User Management/ Profiles ##  
   
 Users can modify their individual profiles and view their permissions level.  
   
-## Job Setup/ Management/ Review##   
+## Job Setup/ Management/ Review ##   
   
 From this view, Admin Users can **Create** a job, **Assign** a job to another user, **Start** work on a job, **Resume** a paused job, **Review and Edit** their completed work on a job, and **Accept** finalized jobs that have been sent by Normal Users.  
   
 From this view, Normal Users can **Start** a job that has been assigned to them, **Resume** a paused job, **Review and Edit** their completed work on Job, and **Send for Approval** for jobs that they have completed and wish to finalize.  
   
-## Tagging View##   
+## Tagging View ##   
   
 Once a user has chosen to Start or Resume work on a job, the user will be directed to the Tagging View, where users can select which categories to label an individual keyword with. A keyword can be **Skipped**, labelled as a **Stopword**, or assigned one or more categories. Users also have the ability to **Add a Category**, as the categories are meant to evolve over time.  
   
