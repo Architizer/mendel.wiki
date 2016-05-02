@@ -1,11 +1,18 @@
+## Normal User Flow  
+- Login, Job Setup/ Management/ Review, Tagging View, LogOut  
+- Additional Pages: User Management/ Profile, Help
+  
+  
 ## Login   
   
-In order to tag keywords, users must **log in**.  
+In order to tag keywords, users must **log in** or create a new profile. Users must have an admin-designated PIN in order to create a profile. 
   
   
-## User Management/ Profiles   
+## User Management/ Profile   
   
-Normal Users can view and modify their individual profiles and view their permissions levels. Admin Users can view and modify their profiles, view their permissions levels, view ALL users on Mendel, and assign user permissions.   
+Normal Users can view and modify their individual profiles and view their permissions levels.  
+  
+Admin Users can view and modify their profiles, view their permissions levels, view ALL users on Mendel, and assign user permissions. Admin Users can generate PINs from this view to invite Normal Users to use Mendel.   
   
   
 ## Job Setup/ Management/ Review    
@@ -32,8 +39,13 @@ The tagging view also shows contextual information and additional metadata on ea
 A user can choose to pause tagging in the middle of a Job and return to it at a later time. A counter will show how many keywords the user has finished tagging/ how many keywords remain.  
   
 Once the user has completed the last word in a Job, he or she gets a badge for completing the Job. At this point, the user is able to Review the Job to see his
-
-
-
   
-Data is inputed into Mendel in the following way:
+  
+## Help  
+  
+  
+## Logout  
+  
+Logout & thank you Landing Page.
+
+
