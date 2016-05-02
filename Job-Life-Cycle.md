@@ -36,16 +36,19 @@ The tagging view also shows contextual information and additional metadata on ea
 - The keyword's part of speech   
 - The keyword's frequency of appearance in the original data set  
   
+Users should be able to view the keyword in context and choose additional words before and after the keyword if the user determines that the keyword belongs to a more meaningful phrase.  
+  
 A user can choose to pause tagging in the middle of a Job and return to it at a later time. A counter will show how many keywords the user has finished tagging/ how many keywords remain.  
   
-Once the user has completed the last word in a Job, he or she gets a badge for completing the Job. At this point, the user is able to Review the Job to see his
+Once the user has completed the last word in a Job, he or she gets a big pretty badge for completing the Job. At this point, the user is able to go back to **Job Setup/ Management/ Review** to Review completed jobs and edit category assignments for any of the keywords within that completed job.  
   
   
 ## Help  
+  
+Page containing directions and helpful links/ research.
   
   
 ## Logout  
   
 Logout & thank you Landing Page.
-
-
+  
