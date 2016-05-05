@@ -39,3 +39,10 @@ From this view, Normal Users can **Start** a job that has been assigned to them,
   
 ### Object Tagging  
   
+
+
+
+# Normal User Flow  
+  
+* Login, Job Setup/ Management/ Review, Tagging View, LogOut  
+* Additional Pages: User Management/ Profile, Help
