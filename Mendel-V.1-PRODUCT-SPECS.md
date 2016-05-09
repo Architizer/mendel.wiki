@@ -61,7 +61,7 @@ If you hover over each category, the hover will show you:
 * the first 50 words that have been tagged into that category  
   
   
-**User Profile Dropdown: **  
+**User Profile Dropdown:**  
   
 You can click on your picture in the upper right-hand corner and it will drop down into a box showing you a button for logging out and a button directing you to the user profile management page where you can edit your password and personal details. The dropdown box will also contain a couple graphics:  
 * Showing you how many words you have tagged  
