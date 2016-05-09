@@ -1,3 +1,26 @@
+## Features:  
+  
+### Job Management:  
+Job creation, assignment, start, resume, review and edit, send for approval, approve and finalize  
+  
+* Job = batch of 100 - 500 keywords
+* Jobs can be created by Admins and assigned by Admins to Users. Admins can also assign themselves Jobs.
+Jobs can be paused in the middle and resumed at a later time.
+Jobs can be reviewed and the assigned tags can be edited.
+When ready, Jobs can be sent to Admins for final Approval.
+Admins can approve and finalize Jobs.
+Image Tagging
+Weighted Tagging
+Tagging other stuff like firms and projects
+Admin panel: reviewing submitted jobs and approving new GENES
+Viewing current set of genes - add, edit, delete, note for discussion
+User differentiation:
+Admins, Architizer Users, Expert Institutions and Students, Outsourcers
+
+
+
+
+
 # New Feature Batch 1  
   
 ## New Features:  
