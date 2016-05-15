@@ -26,4 +26,7 @@ http://michal.karzynski.pl/blog/2015/04/19/packaging-django-applications-as-dock
 NLP Compromise:  
 http://nlp-compromise.github.io/website/
 
+SyntaxNet: Neural Models of Syntax:  
+https://github.com/tensorflow/models/tree/master/syntaxnet
+
 
