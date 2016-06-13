@@ -38,3 +38,8 @@ Job creation, assignment, start, resume, review and edit, send for approval, app
 * Expert Institutions and Students  
 * Mechanical Turks   
   
+  
+### Tag Management  
+  
+* Ability to add/ edit/ delete tags and genes that can be used in Mendel   
+  
