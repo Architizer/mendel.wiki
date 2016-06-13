@@ -1,15 +1,16 @@
 ### Milestones    
   
-**Friday, May 27**: MVP Mendel ready for QA Testing  
-
-**Friday, June 3**:    
-- Additional interactive features added: command line type to select, tooltips and toggle on/off  
-- Job batches - landing page and selection ability added  
+**Friday, June 17**: MVP Mendel ready for QA Testing + Tagging!  
+- With additional interactive features: command line type to select, tooltips show/ hide  
   
-**Friday, June 17**: Mendel V.2 ready for QA Testing  
+**Friday, July 1**: Mendel V.2 ready for QA Testing  
 - Project tagging functionality added  
+- Image tagging functionality added  
 - Weighted tagging functionality added  
   
-**Friday, June 24**:   
+**Friday, July 15**:   
 - User differentiation - admin functions vs. Architizer functions vs. turking functions    
+- Job batching added  
   
+**Friday, July 20**:  
+- Tag management/ gene management view and functions added  
