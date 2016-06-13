@@ -1,10 +1,10 @@
-### What is Mendel V.1? 
+### What is Mendel MVP? 
 Mendel is a tool for tagging keywords from sets of data.
 
 We get keywords inputted, we read where the keyword came from and what it is, and we assign tags to it. Simple.
 
 
-### Mendel V.1’s Pages:
+### Mendel MVP’s Pages:
 
 1. Login Landing Page (directs to Tagging View)  
 2. Tagging View   
